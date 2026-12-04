@@ -1,5 +1,5 @@
 {
-  "version": "1.0.2",
-  "notas": "Corrección en el actualizador automático y centrado de ventanas.",
+  "version": "1.0.5",
+  "notas": "Mejora en la migracion de alumnos.",
   "url": "https://raw.githubusercontent.com/Cqcretador/es7/main/releases/SistemaEscolar.exe"
 }
