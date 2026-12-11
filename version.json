@@ -1,5 +1,5 @@
 {
-  "version": "1.0.8",
-  "notas": "Agrega botones para cerrar y abrir cuatrimestres.",
+  "version": "1.0.9",
+  "notas": "Mejora para que actualice solo sin error dll",
   "url": "https://raw.githubusercontent.com/Cqcretador/es7/main/releases/SistemaEscolar.exe"
 }
